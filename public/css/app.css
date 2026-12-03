@@ -1,0 +1,53 @@
+/* Gaya diambil dari template "Forever": Outfit + Playfair Display, hitam-putih minimalis, aksen oranye */
+:root{--c-black:#000;--c-white:#fff;--c-d-gray:#3d3d3d;--c-gray:#878787;--c-m-gray:#e0e0e0;--c-orange:#ed5733;--c-pink:#bf83a6;--c-bg:#faf8f5}
+body{font-family:"Outfit",sans-serif;background:var(--c-white);color:#222}
+h1,h2,h3,.brand,.display{font-family:"Playfair Display",serif}
+a{color:inherit}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-thumb{background:#8d8d8d;border-radius:5px}
+.topbar{background:var(--c-black);color:#fff;font-size:.8rem;padding:.35rem 0;text-align:center}
+.navbar{border-bottom:1px solid var(--c-m-gray)}
+.brand{font-size:1.5rem;font-weight:700;text-decoration:none;color:#000}
+.brand span{color:var(--c-orange)}
+.btn-dark{background:#000;border-color:#000}.btn-dark:hover{background:var(--c-d-gray);border-color:var(--c-d-gray)}
+.btn-accent{background:var(--c-orange);border-color:var(--c-orange);color:#fff}.btn-accent:hover{background:#d44a29;color:#fff}
+.text-accent{color:var(--c-orange)}
+.hero{background:var(--c-bg);border-bottom:1px solid var(--c-m-gray)}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}
+.section-title{display:flex;align-items:center;gap:.75rem;font-size:1.6rem;margin-bottom:1.25rem}
+.section-title::after{content:"";height:2px;width:56px;background:#000}
+.cat-pill{display:flex;flex-direction:column;align-items:center;gap:.35rem;padding:1rem .5rem;border:1px solid var(--c-m-gray);border-radius:12px;text-decoration:none;text-align:center;font-size:.85rem;transition:.25s;height:100%}
+.cat-pill i{font-size:1.7rem}.cat-pill:hover{border-color:#000;transform:translateY(-3px)}
+.pcard{position:relative;text-decoration:none;display:block}
+.pcard .ph{aspect-ratio:4/5;background:#f1efeb;overflow:hidden;border-radius:10px;position:relative}
+.pcard img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.pcard:hover img{transform:scale(1.06)}
+.pcard .title{font-size:.95rem;margin:.55rem 0 .1rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#222}
+.pcard .price{font-weight:600}
+.pcard .meta{font-size:.78rem;color:var(--c-gray)}
+.tag{position:absolute;top:8px;left:8px;background:#000;color:#fff;font-size:.7rem;padding:.15rem .5rem;border-radius:20px}
+.tag.sold{background:var(--c-orange)}.tag.reserved{background:#b58900}
+.wish{position:absolute;top:8px;right:8px;z-index:2}
+.wish button{background:#fff;border:0;border-radius:50%;width:34px;height:34px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.wish button.on i{color:var(--c-orange)}
+.gallery-main{aspect-ratio:4/5;background:#f1efeb;border-radius:12px;overflow:hidden}
+.gallery-main img{width:100%;height:100%;object-fit:cover}
+.thumb{width:68px;height:84px;object-fit:cover;border-radius:8px;cursor:pointer;border:2px solid transparent}
+.thumb.active{border-color:#000}
+.price-big{font-size:2rem;font-weight:700}
+.avatar{width:42px;height:42px;border-radius:50%;background:#000;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:600;flex-shrink:0}
+.box{border:1px solid var(--c-m-gray);border-radius:12px;padding:1.1rem}
+.footer{background:var(--c-bg);border-top:1px solid var(--c-m-gray)}
+.filter-box label{font-size:.8rem;color:var(--c-gray);margin-bottom:.15rem}
+/* chat */
+.chat-wrap{height:calc(100vh - 330px);min-height:360px;overflow-y:auto;background:#f6f4f0;border-radius:12px;padding:1rem}
+.bubble{max-width:78%;padding:.55rem .8rem;border-radius:14px;margin-bottom:.5rem;width:fit-content;word-wrap:break-word}
+.bubble.me{margin-left:auto;background:#000;color:#fff;border-bottom-right-radius:4px}
+.bubble.them{background:#fff;border:1px solid var(--c-m-gray);border-bottom-left-radius:4px}
+.bubble small{opacity:.6;font-size:.68rem;display:block;margin-top:.15rem}
+.sys{text-align:center;font-size:.75rem;color:var(--c-gray);margin:.6rem 0}
+.offer{min-width:230px}.offer .amt{font-size:1.25rem;font-weight:700}
+.conv-item{display:flex;gap:.8rem;padding:.8rem;border-bottom:1px solid var(--c-m-gray);text-decoration:none;align-items:center}
+.conv-item:hover{background:#faf8f5}
+.conv-item img{width:54px;height:66px;object-fit:cover;border-radius:8px}
+.step{display:flex;gap:.6rem;font-size:.9rem;color:var(--c-gray)}.step.done{color:#198754}.step.now{color:#000;font-weight:600}
+.qris-img{max-width:260px;width:100%;border:1px solid var(--c-m-gray);border-radius:10px;padding:6px;background:#fff}
